@@ -1,0 +1,14 @@
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\obj\Release\net8.0-windows\FlappyBirdGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\obj\Release\net8.0-windows\FlappyBirdGame.AssemblyInfoInputs.cache
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\obj\Release\net8.0-windows\FlappyBirdGame.AssemblyInfo.cs
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\obj\Release\net8.0-windows\FlappyBirdGame.csproj.CoreCompileInputs.cache
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\bin\Release\net8.0-windows\FlappyBirdGame.exe
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\bin\Release\net8.0-windows\FlappyBirdGame.deps.json
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\bin\Release\net8.0-windows\FlappyBirdGame.runtimeconfig.json
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\bin\Release\net8.0-windows\FlappyBirdGame.dll
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\bin\Release\net8.0-windows\FlappyBirdGame.pdb
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\obj\Release\net8.0-windows\FlappyBirdGame.dll
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\obj\Release\net8.0-windows\refint\FlappyBirdGame.dll
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\obj\Release\net8.0-windows\FlappyBirdGame.pdb
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\obj\Release\net8.0-windows\FlappyBirdGame.genruntimeconfig.cache
+C:\Users\gungo\OneDrive\Masaüstü\fleppy-bird-tuba-direk\FlappyBirdGame\obj\Release\net8.0-windows\ref\FlappyBirdGame.dll
